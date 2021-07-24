@@ -1,0 +1,11 @@
+# keep some clutter out of the inventory
+*.log
+__pycache__/
+AGENTS.md
+.env
+*.pyc
+docs/*.html
+build/
+dist/
+venv/
+*.sqlite3
