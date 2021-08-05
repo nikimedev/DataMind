@@ -1,0 +1,35 @@
+{
+  "domains": [
+    "quiet productivity tools",
+    "minimal social tokens",
+    "personal learning dashboards",
+    "home-brewed research notes",
+    "micro-automation helpers",
+    "community-built experiment logs"
+  ],
+  "mediums": [
+    "single-page web tool",
+    "terminal-first utility",
+    "ambient desktop companion",
+    "mobile-first sketch",
+    "newsletter-powered build log"
+  ],
+  "mechanics": [
+    "incremental journaling prompts",
+    "staged automation scripts",
+    "data visualization with hand-crafted palettes",
+    "daily email digests",
+    "voice notes stitched into stories"
+  ],
+  "constraints": [
+    "built in the evening after the day job",
+    "shipped without backend hosting",
+    "keeps configuration simple"
+  ],
+  "tone": [
+    "playful",
+    "calm",
+    "curious",
+    "reflective"
+  ]
+}
