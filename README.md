@@ -21,3 +21,8 @@ Personal side work often stalls when a developer is swamped. SoloCatalyst replic
 3. Tweak the data file or extend the runner to target different communities
 
 SoloCatalyst assumes a solo creator mindset, so the outputs are intentionally narrow and bite-sized.
+
+## Looking Ahead
+- Add more tone buckets in `data/seed_areas.json` to keep things fresh.
+- Ship short notes from `docs/usage.md` alongside each idea when announcing weekly check-ins.
+- Hook the CLI into a cron job to save the output into a markdown log and review later.
