@@ -11,6 +11,7 @@
     "single-page web tool",
     "terminal-first utility",
     "ambient desktop companion",
+    "self-hosted journal page",
     "mobile-first sketch",
     "newsletter-powered build log"
   ],
@@ -24,7 +25,8 @@
   "constraints": [
     "built in the evening after the day job",
     "shipped without backend hosting",
-    "keeps configuration simple"
+    "keeps configuration simple",
+    "runs on a laptop without extra services"
   ],
   "tone": [
     "playful",
